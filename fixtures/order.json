@@ -1,0 +1,18 @@
+[
+  {
+    "id": "D71",
+    "tank": "T7",
+    "owner": "藤桥",
+    "book": "出口监管",
+    "requestKg": 9200,
+    "departure": "scale-97"
+  },
+  {
+    "id": "D72",
+    "tank": "T7",
+    "owner": "海溪",
+    "book": "出口监管",
+    "requestKg": 8400,
+    "departure": "scale-98"
+  }
+]

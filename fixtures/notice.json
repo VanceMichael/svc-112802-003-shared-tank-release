@@ -1,0 +1,48 @@
+[
+  {
+    "id": "G41",
+    "ref": "G41",
+    "revision": 1,
+    "kind": "结转回执",
+    "tank": "T7",
+    "origin": "I31",
+    "kg": 10000,
+    "result": "受理"
+  },
+  {
+    "id": "G42",
+    "ref": "G41",
+    "revision": 2,
+    "kind": "结转回执",
+    "tank": "T7",
+    "origin": "I31",
+    "kg": 9400,
+    "result": "确认"
+  },
+  {
+    "id": "W97",
+    "ref": "scale-97",
+    "revision": 1,
+    "kind": "称量复核",
+    "tank": "T7",
+    "kg": 9030
+  },
+  {
+    "id": "W97R",
+    "ref": "scale-97",
+    "revision": 2,
+    "kind": "称量复核",
+    "tank": "T7",
+    "kg": 9180
+  },
+  {
+    "id": "G43",
+    "ref": "G41",
+    "revision": 3,
+    "kind": "结转回执",
+    "tank": "T7",
+    "origin": "I31",
+    "kg": 8900,
+    "result": "确认"
+  }
+]
